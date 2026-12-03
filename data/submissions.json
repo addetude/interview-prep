@@ -1,39 +1,123 @@
 [
  {
+  "id": "2208793620",
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "timestamp": 1796317298,
+  "status": "Accepted",
+  "lang": "python",
+  "runtime": "134 ms",
+  "memory": "19.1 MB",
+  "key": "1796317298-best-time-to-buy-and-sell-stock",
+  "runtime_pct": 26.8155,
+  "memory_pct": 38.47380000000002,
+  "passed": 213,
+  "total": 213,
+  "claims": {
+   "time": null,
+   "space": null
+  },
+  "solution_path": "solutions/0121-best-time-to-buy-and-sell-stock/2026-12-03_2208793620.py"
+ },
+ {
+  "id": "2208786771",
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "timestamp": 1796316763,
+  "status": "Accepted",
+  "lang": "python",
+  "runtime": "115 ms",
+  "memory": "19 MB",
+  "key": "1796316763-best-time-to-buy-and-sell-stock",
+  "runtime_pct": 38.46640000000001,
+  "memory_pct": 61.43760000000002,
+  "passed": 213,
+  "total": 213,
+  "claims": {
+   "time": null,
+   "space": null
+  },
+  "solution_path": "solutions/0121-best-time-to-buy-and-sell-stock/2026-12-03_2208786771.py"
+ },
+ {
+  "id": "2208785384",
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "timestamp": 1796316649,
+  "status": "Accepted",
+  "lang": "python",
+  "runtime": "115 ms",
+  "memory": "19.2 MB",
+  "key": "1796316649-best-time-to-buy-and-sell-stock",
+  "runtime_pct": 38.46640000000001,
+  "memory_pct": 24.279400000000017,
+  "passed": 213,
+  "total": 213,
+  "claims": {
+   "time": null,
+   "space": null
+  },
+  "solution_path": "solutions/0121-best-time-to-buy-and-sell-stock/2026-12-03_2208785384.py"
+ },
+ {
+  "id": "2207358352",
   "slug": "container-with-most-water",
   "title": "Container With Most Water",
   "timestamp": 1796145028,
   "status": "Accepted",
   "lang": "python",
+  "runtime": "103 ms",
+  "memory": "20.7 MB",
   "key": "1796145028-container-with-most-water",
+  "runtime_pct": 77.73680000000004,
+  "memory_pct": 9.80730000000004,
+  "passed": 65,
+  "total": 65,
   "claims": {
    "time": null,
    "space": null
-  }
+  },
+  "solution_path": "solutions/0011-container-with-most-water/2026-12-01_2207358352.py"
  },
  {
+  "id": "2202753699",
   "slug": "3sum",
   "title": "3Sum",
   "timestamp": 1795541348,
   "status": "Accepted",
   "lang": "python",
+  "runtime": "780 ms",
+  "memory": "18 MB",
   "key": "1795541348-3sum",
+  "runtime_pct": 38.15880000000005,
+  "memory_pct": 88.3308,
+  "passed": 316,
+  "total": 316,
   "claims": {
    "time": null,
    "space": null
-  }
+  },
+  "solution_path": "solutions/0015-3sum/2026-11-24_2202753699.py"
  },
  {
+  "id": "2202723367",
   "slug": "two-sum-ii-input-array-is-sorted",
   "title": "Two Sum II - Input Array Is Sorted",
   "timestamp": 1795538785,
   "status": "Accepted",
   "lang": "python",
+  "runtime": "10 ms",
+  "memory": "14.2 MB",
   "key": "1795538785-two-sum-ii-input-array-is-sorted",
+  "runtime_pct": 62.04550000000002,
+  "memory_pct": 83.89569999999999,
+  "passed": 26,
+  "total": 26,
   "claims": {
    "time": null,
    "space": null
-  }
+  },
+  "solution_path": "solutions/0167-two-sum-ii-input-array-is-sorted/2026-11-24_2202723367.py"
  },
  {
   "id": "2199496827",
