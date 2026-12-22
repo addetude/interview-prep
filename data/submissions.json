@@ -1,5 +1,41 @@
 [
  {
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "timestamp": 1797910549,
+  "status": "Accepted",
+  "lang": "python3",
+  "key": "1797910549-maximum-average-subarray-i",
+  "claims": {
+   "time": null,
+   "space": null
+  }
+ },
+ {
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "timestamp": 1797910286,
+  "status": "Wrong Answer",
+  "lang": "python3",
+  "key": "1797910286-maximum-average-subarray-i",
+  "claims": {
+   "time": null,
+   "space": null
+  }
+ },
+ {
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I",
+  "timestamp": 1797910084,
+  "status": "Time Limit Exceeded",
+  "lang": "python3",
+  "key": "1797910084-maximum-average-subarray-i",
+  "claims": {
+   "time": null,
+   "space": null
+  }
+ },
+ {
   "id": "2208793620",
   "slug": "best-time-to-buy-and-sell-stock",
   "title": "Best Time to Buy and Sell Stock",
